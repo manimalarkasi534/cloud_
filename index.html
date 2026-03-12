@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Professional Bio-Data</title>
+
+<style>
+/* =====================
+   ROOT VARIABLES
+===================== */
+:root {
+    --bg-gradient: linear-gradient(135deg, #0f172a, #1e293b);
+    --card-bg: rgba(255, 255, 255, 0.96);
+    --primary: #14d2ac;
+    --secondary: #475569;
+    --text-dark: #0f172a;
+    --border: #e5e7eb;
+}
+
+/* =====================
+   RESET
+===================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* =====================
+   BODY
+===================== */
+body {
+    font-family: "Inter", "Segoe UI", system-ui, sans-serif;
+    background: var(--bg-gradient);
+    padding: 60px 20px;
+    color: var(--text-dark);
+}
+
+/* =====================
+   MAIN CARD
+===================== */
+.profile {
+    max-width: 960px;
+    margin: auto;
+    background: var(--card-bg);
+    border-radius: 18px;
+    padding: 45px 50px;
+    box-shadow: 0 30px 60px rgba(0,0,0,0.35);
+}
+
+/* =====================
+   HEADER
+===================== */
+.header {
+    display: grid;
+    grid-template-columns: 1fr 160px;
+    gap: 30px;
+    align-items: center;
+    border-bottom: 2px solid var(--border);
+    padding-bottom: 25px;
+}
+
+.header h1 {
+    font-size: 34px;
+    letter-spacing: 2px;
+    color: var(--primary);
+}
+
+.header p {
+    color: var(--secondary);
+    margin-top: 8px;
+    font-size: 15px;
+}
+
+/* =====================
+   PHOTO
+===================== */
+.photo {
+    width: 150px;
+    height: 190px;
+    border-radius: 12px;
+    border: 3px solid var(--primary);
+    object-fit: cover;
+}
+
+/* =====================
+   SECTIONS
+===================== */
+.section {
+    margin-top: 35px;
+}
+
+.section-title {
+    font-size: 22px;
+    font-weight: 600;
+    margin-bottom: 18px;
+    position: relative;
+    padding-left: 14px;
+}
+
+.section-title::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 50%;
+    width: 4px;
+    height: 70%;
+    background: var(--primary);
+    transform: translateY(-50%);
+    border-radius: 4px;
+}
+
+/* =====================
+   INFO GRID
+===================== */
+.info-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 14px 40px;
+}
+
+.info-item {
+    display: flex;
+}
+
+.info-item span:first-child {
+    width: 160px;
+    font-weight: 600;
+    color: var(--secondary);
+}
+
+.info-item span:last-child {
+    flex: 1;
+}
+
+/* =====================
+   EDUCATION TIMELINE
+===================== */
+.timeline {
+    position: relative;
+    padding-left: 30px;
+}
+
+.timeline::before {
+    content: "";
+    position: absolute;
+    left: 8px;
+    top: 0;
+    bottom: 0;
+    width: 2px;
+    background: var(--border);
+}
+
+.timeline-item {
+    /* position: relative; */
+    margin-bottom: 25px;
+}
+
+.timeline-item::before {
+    content: "";
+    position: absolute;
+    left: -1px;
+    top: 6px;
+    width: 14px;
+    height: 14px;
+    background: var(--primary);
+    border-radius: 50%;
+}
+
+.timeline-item h4 {
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.timeline-item p {
+    font-size: 14px;
+    color: var(--secondary);
+    margin-top: 4px;
+}
+
+/* =====================
+   SKILLS
+===================== */
+.skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.skill {
+    padding: 8px 14px;
+    background: #eef2ff;
+    color: #1e3a8a;
+    border-radius: 999px;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+/* =====================
+   DECLARATION
+===================== */
+.declaration {
+    font-size: 15px;
+    line-height: 1.7;
+    color: var(--secondary);
+}
+
+/* =====================
+   FOOTER
+===================== */
+.footer {
+    margin-top: 35px;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+}
+
+.signature {
+    text-align: right;
+}
+
+/* =====================
+   PRINT (A4)
+===================== */
+@media print {
+    body {
+        background: none;
+        padding: 0;
+    }
+    .profile {
+        box-shadow: none;
+        border-radius: 0;
+    }
+}
+
+/* =====================
+   MOBILE
+===================== */
+@media (max-width: 768px) {
+    .header {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .photo {
+        margin: auto;
+    }
+
+    .info-grid {
+        grid-template-columns: 1fr;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="profile">
+
+    <!-- HEADER -->
+    <div class="header">
+        <div>
+            <h1>JOHN DOE</h1>
+            <p>ful stack developer</p>
+        </div>
+        <img src="photo.jpg" alt="Profile Photo" class="photo">
+    </div>
+
+    <!-- PERSONAL INFO -->
+    <div class="section">
+        <div class="section-title">Personal Information</div>
+        <div class="info-grid">
+            <div class="info-item"><span>Father's Name</span><span>Mr. A.KASI</span></div>
+            <div class="info-item"><span>Date of Birth</span><span>5 MAR 2003</span></div>
+            <div class="info-item"><span>Gender</span><span>Female</span></div>
+            <div class="info-item"><span>Nationality</span><span>Indian</span></div>
+            <div class="info-item"><span>Phone</span><span>+91 98765 43210</span></div>
+            <div class="info-item"><span>Email</span><span>malar@gmail.com</span></div>
+            <div class="info-item"><span>Address</span><span>Salem, Tamilnadu, India</span></div>
+        </div>
+    </div>
+
+    <!-- EDUCATION -->
+    <div class="section">
+        <div class="section-title">Educational Qualification</div>
+        <div class="timeline">
+            <div class="timeline-item">
+                <h4>  BSC - COMPUTER SCIENCE</h4>
+                <p>SENGUNTHAR ART & SCIENCE COLLEGE • 2023 • 78%</p>
+            </div>
+            <div class="timeline-item">
+                <h4>  MSC - COMPUTER SCIENCE</h4>
+                <p>GOVERMENT ARTS COLLEGE - SALEM-07 • 2026 • 82%</p>
+            </div>
+            <div class="timeline-item">
+                <h4>  SSLC</h4>
+                <p>Government High School • 2019 • 88%</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- SKILLS -->
+    <div class="section">
+        <div class="section-title">Skills</div>
+        <div class="skills">
+            <span class="skill">C</span>
+            <span class="skill">Java</span>
+            <span class="skill">Python</span>
+            <span class="skill">HTML</span>
+            <span class="skill">CSS</span>
+            <span class="skill">JavaScript</span>
+            <span class="skill">Dart</span>
+            <span class="skill">React</span>
+        </div>
+    </div>
+
+    <!-- DECLARATION -->
+    <div class="section">
+        <div class="section-title">Declaration</div>
+        <p class="declaration">
+            I hereby declare that the information furnished above is true and accurate
+            to the best of my knowledge and belief.
+        </p>
+    </div>
+
+    <!-- FOOTER -->
+    <div class="footer">
+        <div>
+            <p><strong>Date:</strong> ____________</p>
+            <p><strong>Place:</strong> ____________</p>
+        </div>
+        <div class="signature">
+            <p><strong>Signature</strong></p>
+            <p>______________________</p>
+        </div>
+    </div>
+
+</div>
+
+</body>
+</html>
